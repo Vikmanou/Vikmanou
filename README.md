@@ -55,12 +55,12 @@ Hey, I'm Viken. I make games on Roblox, study Computer Science and spend way too
 ## GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Vikmanou&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=08080A&title_color=DC2626&icon_color=EF4444&text_color=F4F4F5&border_radius=8" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Vikmanou&hide_border=true&background=08080A&ring=DC2626&fire=EF4444&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=DC2626&sideLabels=F4F4F5&dates=9F9FA3&stroke=17171B&border_radius=8" />
+  <img height="170" src="./profile/stats.svg" />
+  <img height="170" src="./profile/streak.svg" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vikmanou&layout=compact&langs_count=20&hide_border=true&bg_color=08080A&title_color=DC2626&text_color=F4F4F5&border_radius=8&card_width=495&custom_title=Most%20Used%20Languages" />
+  <img src="./profile/top-langs.svg" />
 </p>
 
 
