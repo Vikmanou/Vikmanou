@@ -38,7 +38,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=Vikmanou&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=08080A&title_color=DC2626&icon_color=EF4444&text_color=F4F4F5&border_radius=8
+          options: username=Vikmanou&show_icons=true&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&hide_border=true&bg_color=08080A&title_color=DC2626&icon_color=EF4444&text_color=F4F4F5&border_radius=8
           path: profile/stats.svg
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: true
@@ -54,7 +54,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=Vikmanou&layout=compact&langs_count=20&hide_border=true&bg_color=08080A&title_color=DC2626&text_color=F4F4F5&border_radius=8&card_width=495&custom_title=Most%20Used%20Languages
+          options: username=Vikmanou&layout=compact&langs_count=20&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&hide_border=true&bg_color=08080A&title_color=DC2626&text_color=F4F4F5&border_radius=8&card_width=495&custom_title=Most%20Used%20Languages
           path: profile/top-langs.svg
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: true
