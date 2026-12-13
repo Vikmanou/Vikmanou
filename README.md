@@ -63,11 +63,4 @@ Hey, I'm Viken. I make games on Roblox, study Computer Science and spend way too
   <img src="./profile/top-langs.svg" />
 </p>
 
-
----
-
-<p align="center">
-  <i>Thanks for stopping by. Up for a game of chess?</i>
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,45:991B1B,100:08080A&height=120&section=footer" width="100%" />
