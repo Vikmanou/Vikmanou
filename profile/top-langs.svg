@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="184.4"
+          width="184.5"
           height="8"
           fill="#dea584"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="184.4"
+          x="184.5"
           y="0"
-          width="88.73"
+          width="88.7"
           height="8"
           fill="#3d6ac9"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="273.13"
+          x="273.2"
           y="0"
-          width="52.52"
+          width="52.5"
           height="8"
           fill="#00A2FF"
         />
@@ -166,9 +166,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="325.65"
+          x="325.7"
           y="0"
-          width="49.11"
+          width="49.09"
           height="8"
           fill="#000080"
         />
@@ -176,9 +176,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="374.76"
+          x="374.78999999999996"
           y="0"
-          width="26.2"
+          width="26.19"
           height="8"
           fill="#f1e05a"
         />
@@ -186,9 +186,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="400.96"
+          x="400.97999999999996"
           y="0"
-          width="16.32"
+          width="16.31"
           height="8"
           fill="#ffcc33"
         />
@@ -196,9 +196,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="417.28"
+          x="417.28999999999996"
           y="0"
-          width="10.13"
+          width="10.12"
           height="8"
           fill="#3178c6"
         />
@@ -339,14 +339,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#dea584" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Rust 41.44%
+        Rust 41.46%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3d6ac9" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Lean 19.94%
+        Lean 19.93%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
@@ -360,7 +360,7 @@
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#000080" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Lua 11.04%
+        Lua 11.03%
       </text>
     </g>
   </g><g transform="translate(0, 100)">
@@ -381,7 +381,7 @@
     <g class="stagger" style="animation-delay: 1350ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 2.28%
+        TypeScript 2.27%
       </text>
     </g>
   </g><g transform="translate(0, 175)">
